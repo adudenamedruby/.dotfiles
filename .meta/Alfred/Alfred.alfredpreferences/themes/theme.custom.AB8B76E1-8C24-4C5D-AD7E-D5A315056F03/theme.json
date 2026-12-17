@@ -1,31 +1,5 @@
 {
   "alfredtheme" : {
-    "result" : {
-      "textSpacing" : 8,
-      "subtext" : {
-        "size" : 12,
-        "colorSelected" : "#B9A05AD9",
-        "font" : "Hack Regular Nerd Font Complete Mono",
-        "color" : "#FFF7D640"
-      },
-      "shortcut" : {
-        "size" : 18,
-        "colorSelected" : "#AA60F3FF",
-        "font" : "Hack Regular Nerd Font Complete Mono",
-        "color" : "#5D502EFF"
-      },
-      "backgroundSelected" : "#5D502EC2",
-      "text" : {
-        "size" : 16,
-        "colorSelected" : "#EFCE73FF",
-        "font" : "Fira Code",
-        "color" : "#BBA25BA9"
-      },
-      "iconPaddingHorizontal" : 7,
-      "roundness" : 3,
-      "paddingVertical" : 4,
-      "iconSize" : 40
-    },
     "search" : {
       "backgroundSelected" : "#B5D5FFFF",
       "paddingHorizontal" : 8,
@@ -41,7 +15,7 @@
       "paddingVertical" : 4
     },
     "window" : {
-      "color" : "#070C0EE8",
+      "color" : "#070C0ED6",
       "paddingHorizontal" : 10,
       "width" : 680,
       "borderPadding" : 0,
@@ -50,11 +24,39 @@
       "roundness" : 8,
       "paddingVertical" : 5
     },
+    "result" : {
+      "textSpacing" : 8,
+      "subtext" : {
+        "size" : 12,
+        "colorSelected" : "#B9A05AD9",
+        "font" : "Hack Regular Nerd Font Complete Mono",
+        "color" : "#FFF7D63F"
+      },
+      "shortcut" : {
+        "size" : 18,
+        "colorSelected" : "#AA60F3FF",
+        "font" : "Hack Regular Nerd Font Complete Mono",
+        "color" : "#5D502EFF"
+      },
+      "backgroundSelected" : "#5D502EC1",
+      "text" : {
+        "size" : 16,
+        "colorSelected" : "#EFCE73FF",
+        "font" : "Fira Code",
+        "color" : "#BBA25BA9"
+      },
+      "iconPaddingHorizontal" : 7,
+      "roundness" : 3,
+      "paddingVertical" : 4,
+      "iconSize" : 40
+    },
+    "blurMode" : 0,
     "visualEffectMode" : 2,
     "separator" : {
       "color" : "#282B3500",
       "thickness" : 1
     },
+    "appearanceMode" : 2,
     "scrollbar" : {
       "color" : "#F6CE54FF",
       "thickness" : 0
